@@ -1,1 +1,8 @@
-.venv/\n__pycache__/\n*.egg-info/\n*.pyc\ndist/\nbuild/\n.pytest_cache/\n.coverage
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+dist/
+build/
+.pytest_cache/
+.coverage
