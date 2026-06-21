@@ -1,0 +1,2 @@
+[console_scripts]
+docs-standardizer = docs_standardizer.cli:main

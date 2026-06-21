@@ -1,0 +1,35 @@
+# docs-standardizer configuration
+# Copy this to .docs-standardizer.yml in your project root to customize.
+
+# File types to scan
+file_types:
+  - "*.md"
+  - "*.xml"
+  - "*.rst"
+
+# Paths to exclude (glob patterns)
+exclude:
+  - "node_modules/**"
+  - ".git/**"
+  - "venv/**"
+  - "__pycache__/**"
+  - "*.min.*"
+
+# Rule configuration
+# Set enabled: false to disable a rule, or override severity.
+rules:
+  formatting:
+    enabled: true
+  voice:
+    enabled: true
+  metadata:
+    enabled: true
+
+# AI configuration (only used with --ai flag)
+ai:
+  enabled: false
+  model: "claude-sonnet-4-20250514"
+  # Confirm each AI fix before applying (disable with --no-confirm)
+  confirm_before_fix: true
+  # Safety limit: max files to fix in a single run
+  max_files_per_run: 50
